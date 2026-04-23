@@ -1,0 +1,9 @@
+python-dotenv
+youtube-transcript-api
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+tiktoken
